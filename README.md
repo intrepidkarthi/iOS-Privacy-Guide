@@ -317,6 +317,14 @@ Standard Notes official site: https://standardnotes.com/
 
 App Store link: https://apps.apple.com/us/app/standard-notes/id1285392450
 
+**DailyVox**
+
+DailyVox is a free, privacy-focused voice diary for iPhone. Unlike Apple's built-in Journal app which syncs data to iCloud, DailyVox processes everything 100% on-device. Speech recognition, NLP-based mood tracking, and sentiment analysis all run locally using Apple's NaturalLanguage and Speech frameworks. No accounts are required, no data is sent to any server, and no third-party SDKs are included. Apple's App Store privacy label confirms: **Data Not Collected**.
+
+DailyVox official site: https://getdailyvox.com
+
+App Store link: https://apps.apple.com/app/id6760454642
+
 **Signal**
 
 Signal is an alternative end-to-end encrypted messaging app. It’s extremely easy to use and setup. All it requires is a phone number and a PIN. The transparency and fact that Signal is open source makes it a superior option to iMessage. They also don’t store your messages on their servers; all data is stored on your local device and the device of the person you're communicating with, nothing more. Like many of the other recommendations, we don’t go into much depth about this particular app as it’s beyond the scope of this guide, however we encourage you to look further into it.
